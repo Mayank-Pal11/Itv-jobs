@@ -1,0 +1,21 @@
+<div class="container mt-4">
+  <h2>Edit Job</h2>
+  <form (ngSubmit)="updateJob()">
+    <div class="mb-3">
+      <label>Title</label>
+      <input [(ngModel)]="title" name="title" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+      <label>Description</label>
+      <input [(ngModel)]="description" name="description" class="form-control" required />
+    </div>
+
+    <div class="mb-3">
+      <label>Openings</label>
+      <input type="number" [(ngModel)]="openings" name="openings" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-success" (click)="updateJob()">Update</button>
+  </form>
+</div>
